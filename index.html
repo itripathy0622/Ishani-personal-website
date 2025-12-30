@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ishani Tripathy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/variables.css" />
+  <link rel="stylesheet" href="styles/base.css" />
+  <link rel="stylesheet" href="styles/components.css" />
+</head>
+<body>
+  <div class="banner top" aria-hidden="true"></div>
+
+  <button class="theme-toggle" id="themeToggle" aria-label="Toggle light or dark theme">
+    <span class="toggle-sun" aria-hidden="true">☀️</span>
+    <span class="toggle-moon" aria-hidden="true">🌙</span>
+  </button>
+
+  <main id="container" class="snap-container">
+    <!-- PAGE 1 – HERO -->
+    <section class="page hero" id="hero" role="region" aria-label="About Ishani">
+      <img class="bg-image" id="heroBg" alt="Background image for hero section" />
+      <div class="hero-inner">
+        <p class="eyebrow">Hello, I'm</p>
+        <h1 id="heroName"></h1>
+        <p class="subtitle" id="heroSubtitle"></p>
+        <figure class="hero-portrait-wrap">
+          <img id="heroPortrait" class="hero-portrait" alt="Full body portrait" />
+        </figure>
+        <div class="socials">
+          <a id="linkedinLink" class="icon-btn" target="_blank" rel="noopener" aria-label="LinkedIn profile">
+            <img src="assets/icons/linkedin.svg" alt="LinkedIn" />
+          </a>
+          <a id="instagramLink" class="icon-btn" target="_blank" rel="noopener" aria-label="Instagram profile">
+            <img src="assets/icons/instagram.svg" alt="Instagram" />
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 2 – CAROUSEL + SECTION SHORTCUTS -->
+    <section class="page gallery" id="gallery" role="region" aria-label="Showcase and navigation">
+      <img class="bg-image" id="galleryBg" alt="Background image for gallery section" />
+      <div class="stacked">
+        <h2>Showcase</h2>
+        <div class="carousel" id="carousel" aria-label="Image carousel"></div>
+        <nav class="section-chips" aria-label="Jump to sections">
+          <button class="chip" data-target="#education">Education</button>
+          <button class="chip" data-target="#experiences">Experiences</button>
+          <button class="chip" data-target="#contact">Contact</button>
+        </nav>
+      </div>
+    </section>
+
+    <!-- PAGE 3 – DETAILS -->
+    <section class="page details" id="details" role="region" aria-label="Education and experience">
+      <div class="stacked">
+        <section id="education" aria-label="Education">
+          <h2>Education</h2>
+          <div id="educationList" class="card-list"></div>
+        </section>
+
+        <section id="experiences" aria-label="Experiences">
+          <h2>Experiences</h2>
+          <div id="experienceList" class="card-list"></div>
+        </section>
+
+        <section id="contact" aria-label="Contact">
+          <h2>Contact</h2>
+          <div class="contact-card">
+            <p>Email: <a id="contactEmail" href="mailto:">email</a></p>
+            <p>LinkedIn: <a id="contactLinkedIn" target="_blank" rel="noopener">Profile</a></p>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <script src="scripts/config.js"></script>
+  <script src="scripts/main.js"></script>
+</body>
+</html>

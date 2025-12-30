@@ -1,0 +1,23 @@
+/* Reusable UI patterns */
+.link { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.link:hover { color: var(--accent-strong); }
+
+.hr { height: 1px; background: var(--chip-border); margin: var(--space-5) 0; }
+
+.btn {
+    display: inline-block;
+    padding: 12px 18px;
+    border-radius: 999px;
+    background: var(--accent);
+    color: #fff;
+    font-weight: 600;
+    border: 1px solid var(--accent);
+    box-shadow: var(--shadow-1);
+}
+.btn:hover { background: var(--accent-strong); }
+.btn.ghost {
+    background: transparent;
+    color: var(--text);
+    border-color: var(--chip-border);
+}
+.btn.ghost:hover { border-color: var(--accent); color: var(--accent); }
