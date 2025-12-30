@@ -1,27 +1,27 @@
-# Ishani Personal Website – How to Edit
+# Ishani Personal Website – Quick Edit Guide
 
-## 1) Install
-Open the folder in VS Code. Install the **Live Server** extension (Ritwick Dey). Right‑click `index.html` → **Open with Live Server**.
+## Run locally
+- From the project root: `python3 -m http.server 5500` then open `http://localhost:5500/` (Ctrl+C to stop).
+- Or use VS Code Live Server: right-click `index.html` → **Open with Live Server**.
 
-## 2) What to edit
-- **Text, links, images:** `scripts/config.js`
-- `hero.name`, `hero.subtitle`, `hero.links` (LinkedIn/Instagram)
-- `hero.backgroundImage`, `gallery.images` (carousel)
-- `education` entries and `experiences` (copy + paste existing objects)
-- `contact.email`, `contact.linkedin`
-- **Colors/fonts:** `styles/variables.css`
-- Toggle Carnegie palette: set `branding.useCarnegieVariant = true` in `config.js`.
-- **Logos & images:** put files in `assets/images/...` and update paths in `config.js`.
+## What to edit
+- Primary content/config: `scripts/config.js`
+  - `hero.name`, `hero.subtitle`, `hero.backgroundImage`
+  - Optional portrait: set `hero.fullBodyImage` (e.g., `assets/images/hero-portrait.jpg`) or leave `''` to hide.
+  - `hero.links` and `contact` URLs/emails
+  - `gallery.backgroundImage`, `gallery.images`
+  - `education` and `experiences` arrays (copy existing objects as templates)
+  - `branding.useCarnegieVariant = true` to switch to the Carnegie red palette
+- Styling tokens (colors, fonts, spacing): `styles/variables.css`
+- Layout/components: `styles/base.css`, `styles/components.css`
 
-## 3) Recommended assets
-- `assets/images/hero.jpg` – wide hero background (≥1920×1080)
-- `assets/images/gallery-bg.jpg` – optional background for page 2
-- `assets/images/carousel-1.jpg`, `carousel-2.jpg`, ... – landscape showcase images
-- `assets/images/school-logos/*.png` – small school logos (48–64px)
-- `assets/images/company-logos/*.png` – company logos
-- `assets/icons/linkedin.svg`, `assets/icons/instagram.svg`
+## Assets and paths
+- Backgrounds and carousel: `assets/images/hero.jpg`, `gallery-bg.jpg`, `carousel-*.jpg`
+- Logos: `assets/professional-logos/*.png` (citi, pg, cmu, hbs, exxonmobil, timken, etc.)
+- Social icons: `assets/icons/linkedin.svg`, `assets/icons/instagram.svg`
+- Add new files to those folders and update paths in `scripts/config.js` if names differ.
 
-## 4) Notes
-- Light/Dark is stored in the browser (localStorage).
-- Scroll snapping: each page fills the viewport; chips on Page 2 jump to sections on Page 3.
-- All components are accessible (alt text, aria labels, focus outlines).
+## Notes
+- Light/dark preference is stored in the browser (localStorage).
+- Scroll snapping is gentle (`proximity`); page chips on the gallery page jump to sections below.
+- Portrait and top CTA buttons are optional; only the round social icons remain by default.
